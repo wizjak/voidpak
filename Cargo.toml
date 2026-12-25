@@ -1,0 +1,16 @@
+[package]
+name = "vpak"
+version = "0.2.0"
+edition = "2021"
+description = "Lightweight pacman-style wrapper for XBPS on Void Linux"
+license = "MIT"
+
+[[bin]]
+name = "vpak"
+path = "src/main.rs"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+panic = "abort"
